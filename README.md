@@ -18,7 +18,7 @@
 npm i -g openskills
 
 # 安装本技能集
-openskills install <your-username>/投资skill --global
+openskills install cuowuxuexi/investment-skills --global
 
 # 同步到 AGENTS.md
 openskills sync
